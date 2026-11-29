@@ -50,17 +50,6 @@ styles.css          custom styling          test_summarizer.py  batch test
 samples/            4 sample articles       sample_outputs/ generated summaries
 ```
 
-## Screenshots
-Run the app, then save screenshots into a `screenshots/` folder and update the links below.
-
-| Screen | Image |
-|---|---|
-| Home page with Key Features | `![Home](screenshots/01_home.png)` |
-| Short summary | `![Short](screenshots/02_short.png)` |
-| Medium summary | `![Medium](screenshots/03_medium.png)` |
-| Detailed summary with stats | `![Detailed](screenshots/04_detailed.png)` |
-| Sidebar history & model selector | `![Sidebar](screenshots/05_sidebar.png)` |
-
 ## Troubleshooting
 - **"No API key found"** - check `.env` exists in the project root, or paste a key in the sidebar.
 - **Rate limited** - wait a minute; raise `--delay` for the batch test.
